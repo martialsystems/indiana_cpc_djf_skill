@@ -80,7 +80,7 @@ WINTER_LAKE_SHA = "6b47f21"
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 LIVE_BARS_SUBTITLE = (
-    "Holdout Brier. CPC vs equal chance vs last year. Skill, not a winter forecast."
+    "Holdout Brier. CPC vs equal chance. Last year is the note, not a bar. Skill, not a winter forecast."
 )
 LIVE_NORTH_SUBTITLE = (
     "Holdout temperature Brier. North vs south. Split, not a statewide stripe."
