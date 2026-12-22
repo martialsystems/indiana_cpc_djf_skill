@@ -1,6 +1,6 @@
 # Agent notes: indiana_cpc_djf_skill
 
-Public GitHub. MIT. Question: Do issued CPC DJF temperature and precipitation outlooks beat climatology at South Bend, Fort Wayne, Indianapolis, and Evansville?
+Public GitHub. MITNC-1.0. Question: Do issued CPC DJF temperature and precipitation outlooks beat climatology at South Bend, Fort Wayne, Indianapolis, and Evansville?
 
 Live lock `a95a16b`: temperature Brier 0.643 vs equal chance 0.667 (yes); precipitation 0.809 vs 0.667 (no). Do not average it. Evansville precipitation 0.495 is a station row, not a statewide precip win. Contestant is issued CPC August lead 4. Last year is in the table, not the hero bars. Ridge and HGB stay off this tree. Confirmation DJF 2025-26 is out of train and out of tercile cuts. The live lead-4 URL is not the science lock. Result goes on the ledger either way. It does not rewrite the Winter outlook hero.
 
